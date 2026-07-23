@@ -1,0 +1,25 @@
+[build-system]
+requires = [
+    "setuptools>=68",
+    "wheel",
+    "pybind11>=2.11",
+]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "webp-decoder-gpu"
+version = "0.1.0"
+description = "Extract lossy WebP VP8 frames and package them as in-memory IVF streams"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+example = [
+    "matplotlib>=3.5",
+    "jupyterlab>=4",
+    "numpy>=1.23",
+]
+
+[tool.setuptools]
+packages = ["webp_decoder_gpu"]
